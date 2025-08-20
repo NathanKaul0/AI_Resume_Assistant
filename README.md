@@ -40,3 +40,14 @@ skills or misaligned language in their resume.
 - **Bullet Point Suggestions** – Automatically improve resume bullet points using an LLM.
 
 ---
+## Example Workflow
+
+- Upload your resume and the job posting.
+- View Similarity Score between the two documents.
+- Check Missing Keywords critical for the role.
+- Explore Visualizations (heatmaps, bar plots, word clouds).
+- Generate Suggestions — AI improves your resume bullet points.
+
+---
+## License
+This project is licensed under the MIT License.
