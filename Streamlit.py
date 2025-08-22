@@ -11,6 +11,7 @@ import pandas as pd
 import tempfile
 import openai
 from openai import OpenAI
+import os
 
 # Helper functions
 def extract_text_from_pdf(uploaded_file):
